@@ -1,2 +1,0 @@
-# Bengkel-las
-Jasa properti
